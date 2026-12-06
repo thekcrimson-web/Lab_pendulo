@@ -182,7 +182,7 @@ def ajuste_lineal():
 
 
 # ==========================================
-# 7. DETECTAR POSIBLES OUTLIERS
+# 4. DETECTAR POSIBLES OUTLIERS
 # ==========================================
 
 def detectar_outliers():
@@ -378,11 +378,11 @@ def main():
             cargar_csv()
 
         elif opcion == "8":
-            print("Gracias por utilizar el laboratorio virtual.")
+            print("Gracias por utilizar el laboratorio virtual espero que te sirviera .")
             break
 
         else:
-            print("Opcion invalida. Intente nuevamente.")
+            print("Opcion invalida, pot favor intente nuevamente.")
 
 
 # Ejecutar el programa
